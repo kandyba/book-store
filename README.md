@@ -63,11 +63,11 @@ npx expo start
 
 ## 📸 Screenshots
 
-### 📕 Book List
-![Book List](/mnt/data/book-list.png)
+### 📚 Book List
+![Book List](./assets/screens/book-list.png)
 
 ### ➕ Add New Book
-![Add New Book](/mnt/data/add-new-book.png)
+![Add New Book](./assets/screens/add-new-book.png)
 
 ### ✏️ Update Book
-![Update Book](/mnt/data/update-book.png)
+![Update Book](./assets/screens/update-book.png)
